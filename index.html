@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karavian Candramawa · Talent Profile</title>
+<meta name="description" content="Profil talent Karavian Candramawa">
+<meta name="theme-color" content="#ecebe7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@200;300;400;600&family=Archivo+Black&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- filter titik-titik (efek grain/stipple seperti poster) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="stip" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0" result="na"/>
+    <feComposite in="SourceAlpha" in2="na" operator="arithmetic" k1="0" k2="1.7" k3="1" k4="-1.15" result="m"/>
+    <feComponentTransfer in="m"><feFuncA type="discrete" tableValues="0 1"/></feComponentTransfer>
+  </filter>
+</svg>
+<div class="blob" id="blob" aria-hidden="true"></div>
+
+<div class="app">
+  <header class="top">
+    <div class="meta" id="metaL"></div>
+    <nav class="tabs" id="tabs" aria-label="Menu utama"></nav>
+    <div class="meta r" id="metaR"></div>
+  </header>
+
+  <main id="stage" class="stage" tabindex="-1"></main>
+
+  <footer class="pager" aria-label="Navigasi halaman">
+    <button id="prev" aria-label="Halaman sebelumnya">‹</button>
+    <div class="where"><b id="pos"></b><span id="pname"></span></div>
+    <button id="next" aria-label="Halaman berikutnya">›</button>
+  </footer>
+</div>
+
+<dialog id="dlg"><button class="x" id="dx" aria-label="Tutup">×</button><div id="dbody"></div></dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
