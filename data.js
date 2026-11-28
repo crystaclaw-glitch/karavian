@@ -56,6 +56,12 @@ window.SITE = {
   padlet: "",                       // isi link EMBED padlet kalau mau ada tombol "Padlet" (lihat README)
   testimonials: [],                 // biarkan kosong, isinya diambil dari testimoni.txt
 
+  /* ---------- RENT / KONTAK ---------- */
+  contact: {
+    manager: { label: "Manager", handle: "@ruddels",    url: "https://t.me/ruddels",    cta: "Chat on Telegram" },
+    agency:  { label: "Agency",  handle: "@iDebaucher", url: "https://t.me/iDebaucher", cta: "Open channel", note: "Telegram channel" }
+  },
+   
   /* ---------- JADWAL ----------
      start / end format: "TAHUN-BULAN-TANGGAL" (contoh "2026-09-30").
      end boleh dikosongkan kalau cuma 1 hari atau belum tahu selesainya.
