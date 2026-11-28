@@ -3,7 +3,7 @@
    Cukup edit teks di sini, simpan, lalu push ke GitHub.
    ========================================================= */
 window.SITE = {
-  handle: "@usernamekamu",          // tampil di pojok kanan atas (ganti ya)
+  handle: "@ruddels",          // tampil di pojok kanan atas (ganti ya)
   number: "001",                    // nomor kecil di pojok kiri atas
   name: "Karavian Candramawa",
   photo: "assets/photo.jpg",        // foto utama (kotak terakhir di halaman Profil)
