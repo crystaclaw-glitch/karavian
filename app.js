@@ -7,13 +7,13 @@
 
   /* ---------- daftar halaman ---------- */
   const PAGES = [
-    { id: 'profil',       tab: 'profil', label: 'Profil',       fn: cover },
-    { id: 'data',         tab: 'profil', label: 'Data diri',    fn: data },
-    { id: 'intro',        tab: 'profil', label: 'Perkenalan',   fn: intro },
+    { id: 'profil',       tab: 'profil', label: 'Profile',       fn: cover },
+    { id: 'data',         tab: 'profil', label: 'About him',    fn: data },
+    { id: 'intro',        tab: 'profil', label: 'Introduction',   fn: intro },
     { id: 'avatar',       tab: 'profil', label: 'Avatar',       fn: avatar },
     { id: 'availability', tab: 'profil', label: 'Availability', fn: avail },
-    { id: 'testimoni',    tab: 'testi',  label: 'Testimoni',    fn: testi },
-    { id: 'jadwal',       tab: 'jadwal', label: 'Jadwal',       fn: jadwal },
+    { id: 'testimoni',    tab: 'testi',  label: 'Testimonials',    fn: testi },
+    { id: 'jadwal',       tab: 'jadwal', label: 'Schedule',       fn: jadwal },
     { id: 'rent',         tab: 'rent',   label: 'Rent',         fn: rent }
   ];
     const TABS = [['profil', 'Profil'], ['testi', 'Testimoni'], ['jadwal', 'Jadwal'], ['rent', 'Rent']];
