@@ -13,9 +13,10 @@
     { id: 'avatar',       tab: 'profil', label: 'Avatar',       fn: avatar },
     { id: 'availability', tab: 'profil', label: 'Availability', fn: avail },
     { id: 'testimoni',    tab: 'testi',  label: 'Testimoni',    fn: testi },
-    { id: 'jadwal',       tab: 'jadwal', label: 'Jadwal',       fn: jadwal }
+    { id: 'jadwal',       tab: 'jadwal', label: 'Jadwal',       fn: jadwal },
+    { id: 'rent',         tab: 'rent',   label: 'Rent',         fn: rent }
   ];
-  const TABS = [['profil', 'Profil'], ['testi', 'Testimoni'], ['jadwal', 'Jadwal']];
+    const TABS = [['profil', 'Profil'], ['testi', 'Testimoni'], ['jadwal', 'Jadwal'], ['rent', 'Rent']];
   const BLOBS = [['70%','62%',1.05],['24%','72%',.9],['78%','30%',1.1],['30%','40%',1],['72%','70%',.95],['20%','30%',1.15],['75%','55%',1]];
 
   let cur = 0;
@@ -136,7 +137,17 @@
         ${mini('j', items.length, per, st.jadwalPage)}
       </div></section>`;
   }
-
+  function rent() {
+    const C = S.contact, link = (o, cls) => `<a class="rbox ${cls}" href="${esc(o.url)}" target="_blank" rel="noopener">
+        <span class="rl">${esc(o.label)}${o.note ? ' · ' + esc(o.note) : ''}</span>
+        <span class="rh">${esc(o.handle)}</span>
+        <span class="rc">${esc(o.cta)} ›</span></a>`;
+    return `<section class="page rent">
+      <div class="l"><h2 class="heavy">want to <br>rent?</h2>
+        <p class="small">Contact the manager on Telegram, or visit the agency channel. Check the schedule first to make sure the date is open.</p>
+        <button class="go" data-tab="jadwal">Check schedule ›</button></div>
+      <div class="r">${link(C.manager, 'dark')}${link(C.agency, 'line')}</div></section>`;
+  }
   /* ---------- render & navigasi ---------- */
   function render() {
     const p = PAGES[cur];
