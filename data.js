@@ -71,6 +71,16 @@ window.SITE = {
     { start: "2026-05-17", end: "2026-06-06", status: "On VIP", note: "" },        // cek tanggal mulainya, lihat catatan di bawah
     { start: "2026-06-07", end: "2026-06-09", status: "On REG", note: "" },
     { start: "2026-07-21", end: "2026-08-05", status: "On VIP", note: "Telegram" },
-    { start: "2026-07-22", end: "2026-07-23", status: "On VIP", note: "Line" }
+    { start: "2026-07-22", end: "2026-07-23", status: "On VIP", note: "Line" },
+    { start: "2026-09-22", end: "2026-09-25", status: "On REG", note: "Line" },
+    { start: "2026-09-28", end: "2026-10-01", status: "On VIP", note: "Telegram" },
+    { start: "2026-10-02", end: "2026-10-04", status: "On VIP", note: "Telegram" },
+    { start: "2026-10-17", end: "2026-10-24", status: "On VIP", note: "Telegram" },
+    { start: "2026-10-25", end: "2026-10-31", status: "On VIP", note: "Telegram" },
+    { start: "2026-11-01", end: "2026-11-07", status: "On VIP", note: "Telegram" },
+    { start: "2026-11-08", end: "2026-11-14", status: "On VIP", note: "Telegram" },
+    { start: "2026-11-15", end: "2026-11-21", status: "On VIP", note: "Telegram" },
+    { start: "2026-11-22", end: "2026-11-26", status: "On VIP", note: "Telegram" },
+    { start: "2026-11-28", end: "2026-12-05", status: "On VIP", note: "Telegram" },
   ],
 };
