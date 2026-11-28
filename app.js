@@ -66,7 +66,7 @@
     st.introPage = Math.min(st.introPage, pages - 1);
     const view = S.intro.slice(st.introPage * per, st.introPage * per + per);
     return `<section class="page intro">
-      <h2 class="thin">hello,<b>saya Karav</b></h2>
+      <h2 class="thin">get to know be better, ya?</h2>
       <div class="copy">${view.map((p) => `<p>${esc(p)}</p>`).join('')}</div>${mob ? mini('i', S.intro.length, per, st.introPage) : ''}</section>`;
   }
 
